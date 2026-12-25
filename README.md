@@ -1,6 +1,6 @@
 # Hi, I'm Toprak Ozan Güneysel
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/toprak-ozan-g%C3%BCneysel-a71557299/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/toprak)
 
 Computer Science student & passionate Software Developer focused on building modern, robust, and scalable full-stack applications and data-driven solutions.
@@ -48,6 +48,6 @@ Computer Science student & passionate Software Developer focused on building mod
   Complete event and ticket e-commerce system built with **ASP.NET Core MVC (.NET 8)**, **Entity Framework Core**, dynamic AJAX ticket selection, CSRF validation, and automated SQLite seed data initialization.
 
 * **[🏥 Hospital Readmission Risk Prediction](https://github.com/toprak/hospital-readmission-prediction)**  
-  End-to-end Machine Learning pipeline utilizing **XGBoost** and **SMOTE** for patient 30-day readmission risk classification, served via an interactive **Streamlit** clinical interface.
+  End-to-end Machine Learning pipeline utilizing **XGBoost** and **SMOTE** for patient readmission risk classification, served via an interactive **Streamlit** clinical interface.
 
 ---
