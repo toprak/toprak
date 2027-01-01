@@ -1,6 +1,6 @@
 # Hi, I'm Toprak Ozan Güneysel
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/toprak-ozan-g%C3%BCneysel-a71557299/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/toprakozanguneysel/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/toprak)
 
 Computer Science student & passionate Software Developer focused on building modern, robust, and scalable full-stack applications and data-driven solutions.
